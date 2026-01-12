@@ -1,0 +1,16 @@
+{
+  "type": "report",
+  "original_query": "\n    请生成一份舆情分析报告，包含：\n    1. 总记录数\n    2. “主题类别”的 Top 5\n    3. 2024 vs 2025 同比增减幅   ",
+  "final_prompt": "请生成一份报告，包含以下内容：总记录数。",
+  "data_fragments": {
+    "总记录数": "Unfortunately, I was not able to answer your question, because of the following error:\n\nQwenLLM.call() takes 2 positional arguments but 3 were given\n"
+  },
+  "feasible_tasks": [
+    "总记录数"
+  ],
+  "ignored_tasks": [
+    "主题类别Top5",
+    "2024年记录数",
+    "2025年记录数"
+  ]
+}
